@@ -1,1 +1,1 @@
-Marita's notebook from Honours 2024 can be found [here]().
+Marita's notebook from Honours 2024 can be found [here](https://github.com/memm0740/ELN_USYD_Honours/issues).
